@@ -1,0 +1,7 @@
+{
+  "name": "Code Rank",
+  "description": "An AI-powered competitive coding platform designed to build foundational programming knowledge through daily generated challenges, dynamic execution, and a global ranking system.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
